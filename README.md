@@ -27,7 +27,7 @@ PocketDrive provides file copying. It does not mount the device as a separate Ma
 - [License information](https://ismailmsuya.github.io/pocketdrive/license.html) · [repository notice](LICENSE)
 - [Support guide](SUPPORT.md)
 
-The website addresses above become available after GitHub Pages is enabled for this repository. For support or privacy questions, contact [ismailmsuya@icloud.com](mailto:ismailmsuya@icloud.com). Do not post private files, credentials, or personal information in public issues.
+The website is published on GitHub Pages with HTTPS. For support or privacy questions, contact [ismailmsuya@icloud.com](mailto:ismailmsuya@icloud.com). Do not post private files, credentials, or personal information in public issues.
 
 ## Privacy at a glance
 
